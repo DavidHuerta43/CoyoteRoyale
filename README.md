@@ -41,8 +41,7 @@ Coyote-Royale/
 
 ## Audio
 
-The background music is **"The Russian Gunfighter" by NickPanek**,
-located at `assets/audio/the-russian-gunfighter.mp3`.
+The background music is **"The Russian Gunfighter" by NickPanek** (credits in credits.md)
 
 ## Notes
 
