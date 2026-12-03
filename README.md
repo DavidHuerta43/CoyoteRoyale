@@ -25,20 +25,8 @@ charge that damages the player on contact.
 
 1.  Download or clone the project.
 2.  Keep the folder structure intact.
-3.  Open `index.html` in a modern browser.
-
-## Project structure
-
-``` text
-Coyote-Royale/
-├── index.html
-├── css/styles.css
-├── js/game.js
-├── assets/audio/the-russian-gunfighter.mp3
-├── README.md
-└── CREDITS.md
-```
-
+3.  Open `CoyoteRoyale.html` in a modern browser.
+   
 ## Audio
 
 The background music is **"The Russian Gunfighter" by NickPanek** (credits in credits.md)
